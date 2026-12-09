@@ -1,0 +1,19 @@
+# Plantilla para la firma de release. COPIA este archivo a `android/key.properties`
+# y rellena tus valores. `key.properties`, *.jks y *.keystore están en .gitignore:
+# NUNCA los subas a git ni los compartas.
+#
+# 1) Crea el keystore de subida (una sola vez; guarda bien la contraseña):
+#    keytool -genkey -v -keystore C:\Users\bbaav\diario-em-upload.jks ^
+#            -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+#
+# 2) Copia esta plantilla y pon los valores reales:
+#    - storeFile: ruta ABSOLUTA al .jks (recomendado, para evitar ambigüedades).
+#    - storePassword / keyPassword: las contraseñas que elijas al crear el keystore.
+#    - keyAlias: el alias (aquí, "upload").
+#
+# 3) Compila el bundle firmado:  flutter build appbundle --release
+
+storeFile=C:\\Users\\bbaav\\diario-em-upload.jks
+storePassword=CAMBIA_ESTA_CONTRASEÑA
+keyAlias=upload
+keyPassword=CAMBIA_ESTA_CONTRASEÑA

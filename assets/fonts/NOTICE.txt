@@ -1,0 +1,6 @@
+Roboto-Regular.ttf y Roboto-Bold.ttf
+Familia tipográfica Roboto, © Google, licencia Apache License 2.0.
+https://github.com/googlefonts/roboto  ·  https://www.apache.org/licenses/LICENSE-2.0
+
+Se embeben en la app únicamente para que el informe PDF dibuje correctamente
+los acentos y signos del español, que la fuente integrada del PDF no cubre.
