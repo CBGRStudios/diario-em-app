@@ -1,8 +1,29 @@
-# Diario EM
+# Diario EM — app de registro y control de la esclerosis múltiple
 
-Diario de autoseguimiento para personas con **esclerosis múltiple (EM)**.
-Registra síntomas, brotes, estado de ánimo, fatiga, sueño, medicación, mapa del
-dolor, caídas, citas y más, y genera un informe en PDF para tu neurólogo.
+**App Android gratuita para registrar brotes, síntomas y medicación de la esclerosis
+múltiple (EM) y generar un informe PDF para el neurólogo.** Funciona **sin cuenta y sin
+conexión**: todos los datos se guardan solo en tu móvil. Software libre (GPL-3.0),
+disponible en **6 idiomas** (español, inglés, francés, alemán, italiano y portugués).
+
+> _Free, open-source Android app to track multiple sclerosis (MS): log relapses,
+> symptoms, fatigue, sleep and medication, and export a PDF report for your
+> neurologist. No account, no internet, 100% on-device._
+
+## Descargar
+
+- 🌐 **Web oficial:** <https://diario-em.cbgrstudios.com>
+- 📥 **APK (última versión):** <https://github.com/CBGRStudios/diario-em/releases/latest>
+- 📦 **F-Droid:** próximamente (merge request en revisión)
+
+## Guías
+
+Contenido sobre cómo llevar el seguimiento de la EM (también en
+[inglés](https://diario-em.cbgrstudios.com/en/) y los demás idiomas):
+
+- [Cómo registrar un brote](https://diario-em.cbgrstudios.com/registro-brotes-esclerosis-multiple/)
+- [Llevar el control de la EM](https://diario-em.cbgrstudios.com/control-esclerosis-multiple-app/)
+- [Qué llevar a la consulta del neurólogo](https://diario-em.cbgrstudios.com/informe-neurologo-esclerosis-multiple/)
+- [Escalas PDDS y MFIS-5](https://diario-em.cbgrstudios.com/escalas-pdds-mfis5/)
 
 ## Privacidad
 
@@ -12,6 +33,7 @@ dolor, caídas, citas y más, y genera un informe en PDF para tu neurólogo.
 - **No tiene permiso de INTERNET** en la versión de publicación: la app no envía
   datos a ningún sitio.
 - Sin analítica, sin publicidad y sin SDKs de terceros que recojan datos.
+- Sin ningún laboratorio ni empresa farmacéutica detrás.
 
 Lo que salga de la app (compartir el informe PDF, la copia de seguridad, abrir un
 enlace o el calendario) lo decides tú con las apps del sistema.
@@ -19,10 +41,15 @@ enlace o el calendario) lo decides tú con las apps del sistema.
 ## Funciones
 
 - Check-in diario: ánimo, fatiga, sueño y medicación.
-- Seguimiento de brotes, escalas, mapa del dolor y caídas.
+- Registro de brotes con triaje orientativo (ayuda a distinguir un pseudobrote por calor).
+- Escalas **PDDS** y **MFIS-5**, mapa del dolor y registro de caídas.
 - Tarjeta de urgencias, contactos del equipo médico y citas.
 - Recordatorio diario mediante notificación local.
 - Informe en PDF y copia de seguridad local (exportar/importar).
+
+## Idiomas
+
+Español · English · Français · Deutsch · Italiano · Português
 
 ## Compilar
 
@@ -33,9 +60,14 @@ flutter pub get
 flutter build apk --release
 ```
 
+## Aviso
+
+Diario EM es una herramienta de autoseguimiento. **No es un dispositivo médico, no
+ofrece diagnósticos y no sustituye la valoración de tu equipo de esclerosis múltiple.**
+
 ## Autor y licencia
 
-Autor: **Borja Ahijado Ventura** (CBGR Studios).
+Autor: **Borja Ahijado Ventura** (CBGR Studios) · <https://cbgrstudios.com>
 
 Este programa es software libre: puedes redistribuirlo y/o modificarlo bajo los
 términos de la **GNU General Public License v3.0 o posterior (GPL-3.0-or-later)**,
