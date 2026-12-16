@@ -110,7 +110,7 @@ void main() {
       expect(bytes.length, greaterThan(1000));
       final texto = String.fromCharCodes(bytes);
       expect(texto.startsWith('%PDF'), isTrue);
-      expect(texto.contains('Borja Ahijado Ventura'), isTrue);
+      expect(texto.contains('CBGR Studios'), isTrue);
     });
 
     test('con medicación el PDF es más grande que sin ella', () async {
