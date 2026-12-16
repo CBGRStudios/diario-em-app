@@ -9,6 +9,7 @@
          deniega, el aviso se programa en modo inexacto. -->
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
     <application
+        android:allowBackup="false"
         android:label="Diario EM"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
