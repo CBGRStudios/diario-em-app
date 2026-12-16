@@ -11,7 +11,7 @@ import '../l10n/app_localizations.dart';
 import '../l10n/etiquetas.dart';
 
 /// Autor de todo documento descargable de la casa.
-const String _autor = 'Borja Ahijado Ventura';
+const String _autor = 'CBGR Studios';
 
 /// Nombre de archivo sugerido para la tarjeta de urgencias.
 const String nombreArchivoTarjeta = 'diario-em-tarjeta-urgencias.pdf';
