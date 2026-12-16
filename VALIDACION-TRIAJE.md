@@ -1,7 +1,7 @@
 # Validación del triaje de brotes contra fuente clínica
 
 > SPEC §13/§14, regla 2 (verificar antes de afirmar; no deducir de memoria).
-> Fecha: 2026-12-03. Autor: Borja Ahijado Ventura. **No es asesoramiento
+> Fecha: 2026-12-03. Autor: CBGR Studios. **No es asesoramiento
 > médico:** este documento justifica, con fuentes, la lógica *orientativa* de la
 > app; el triaje nunca diagnostica.
 
