@@ -4,7 +4,7 @@
 > diagnóstico, como la lección de *Origen Visible* frente a *Made in Spain Verificado*).
 > Carpeta: `CBGR-EM/`. Identificador de paquete propuesto: `com.cbgrstudios.diarioem`
 > (definitivo tras publicar; el nombre visible se edita después en Play Console).
-> Fecha: 2026-12-02. Autor: Borja Ahijado Ventura.
+> Fecha: 2026-12-02. Autor: CBGR Studios.
 
 ## 1. Objetivo
 
