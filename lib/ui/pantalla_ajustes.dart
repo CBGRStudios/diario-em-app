@@ -37,7 +37,7 @@ class PantallaAjustes extends StatefulWidget {
 }
 
 class _PantallaAjustesState extends State<PantallaAjustes> {
-  static const String _version = '1.0.0';
+  static const String _version = '1.0.1';
 
   bool _activo = false;
   TimeOfDay _hora = const TimeOfDay(hour: 9, minute: 0);

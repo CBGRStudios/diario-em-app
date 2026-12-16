@@ -13,7 +13,7 @@ disponible en **6 idiomas** (español, inglés, francés, alemán, italiano y po
 
 - 🌐 **Web oficial:** <https://diario-em.cbgrstudios.com>
 - 📥 **APK (última versión):** <https://github.com/CBGRStudios/diario-em/releases/latest>
-- 📦 **F-Droid:** próximamente (merge request en revisión)
+- 🔄 **Actualizaciones automáticas:** con [Obtainium](https://github.com/ImranR98/Obtainium), añadiendo la dirección del repositorio de versiones `https://github.com/CBGRStudios/diario-em`
 
 ## Guías
 
