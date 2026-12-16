@@ -12,7 +12,7 @@ import '../l10n/app_localizations.dart';
 import '../l10n/etiquetas.dart';
 
 /// Autor de todo documento descargable de la casa.
-const String autorInforme = 'Borja Ahijado Ventura';
+const String autorInforme = 'CBGR Studios';
 
 /// Nombre de archivo sugerido para el informe de un periodo.
 String nombreArchivoInforme(DatosInforme d) =>
