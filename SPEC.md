@@ -149,7 +149,7 @@ tarea por pantalla. Es la ventaja competitiva frente a la plantilla genérica.
 3. El **PDF** se genera en el dispositivo, sin red, y abre bien en un visor estándar.
 4. `flutter analyze` limpio, pruebas en verde (incluidas pruebas del motor contra SQLite real),
    APK compila con permisos mínimos.
-5. Las propiedades del documento PDF llevan a **Borja Ahijado Ventura** como autor.
+5. Las propiedades del documento PDF llevan a **CBGR Studios** como autor.
 
 ## 13. Medir antes de construir (regla 1)
 
