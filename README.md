@@ -67,7 +67,7 @@ ofrece diagnósticos y no sustituye la valoración de tu equipo de esclerosis m�
 
 ## Autor y licencia
 
-Autor: **Borja Ahijado Ventura** (CBGR Studios) · <https://cbgrstudios.com>
+Autor: **CBGR Studios** · <https://cbgrstudios.com>
 
 Este programa es software libre: puedes redistribuirlo y/o modificarlo bajo los
 términos de la **GNU General Public License v3.0 o posterior (GPL-3.0-or-later)**,
